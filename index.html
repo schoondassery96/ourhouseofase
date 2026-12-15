@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of ASE | Welcome Home</title>
+
+    <style>
+        :root {
+            --navy: #34465E;
+            --rose: #B98E96;
+            --lavender: #9C9AB5;
+            --ivory: #F7F4EF;
+            --mauve: #746B80;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--ivory);
+            color: var(--navy);
+            font-family: Georgia, serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 22px 6%;
+            border-bottom: 1px solid #ded8d5;
+        }
+
+        .brand {
+            font-size: 21px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin-right: 20px;
+            color: var(--navy);
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .hero img {
+            width: 100%;
+            max-width: 460px;
+            border-radius: 24px;
+            display: block;
+            margin: auto;
+        }
+
+        .eyebrow {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 4px;
+            color: var(--mauve);
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(42px, 6vw, 72px);
+            font-weight: normal;
+            line-height: 1.05;
+            margin: 18px 0;
+        }
+
+        .subtitle {
+            font-size: 23px;
+            font-style: italic;
+            color: var(--mauve);
+        }
+
+        .intro {
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .sections {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 24px 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        h2 {
+            font-size: 30px;
+            font-weight: normal;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e4dce0;
+            border-radius: 18px;
+            padding: 28px;
+        }
+
+        .event-date {
+            color: var(--mauve);
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .card h3 {
+            font-size: 27px;
+            font-weight: normal;
+        }
+
+        .card p {
+            line-height: 1.7;
+            font-family: Arial, sans-serif;
+        }
+
+        .coming-soon {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 30px;
+            background: var(--navy);
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .family-link {
+            padding: 17px 0;
+            border-bottom: 1px solid #eee7e9;
+            font-size: 18px;
+        }
+
+        .family-link small {
+            display: block;
+            margin-top: 6px;
+            color: var(--mauve);
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--ivory);
+            text-align: center;
+            padding: 30px 20px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 700px) {
+            .hero, .sections {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                text-align: center;
+                gap: 25px;
+            }
+
+            header {
+                justify-content: center;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">HOUSE OF ASE</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#events">Events</a>
+        <a href="#family">Family Corner</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <img src="family-portrait.png"
+             alt="Illustrated portrait of Adhul, Sharu and Ephi">
+
+        <div>
+            <div class="eyebrow">Welcome to our home</div>
+
+            <h1>House of ASE</h1>
+
+            <p class="subtitle">
+                Our little corner of the world.
+            </p>
+
+            <p class="intro">
+                We're Adhul, Sharu and Ephi.
+                A little family making big memories.
+                This is where our celebrations,
+                traditions, family gatherings and
+                everyday moments come together.
+            </p>
+
+            <p class="intro">
+                Come on in. There's always room
+                for one more at our table.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="sections">
+
+        <div id="events">
+            <h2>Next up</h2>
+
+            <div class="card">
+                <div class="event-date">
+                    DECEMBER 25, 2026
+                </div>
+
+                <h3>Kappa, Cake &amp; Christmas</h3>
+
+                <p>
+                    A little Christmas magic,
+                    a taste of Kerala and
+                    a whole lot of family.
+                </p>
+
+                <span class="coming-soon">
+                    Event details coming soon
+                </span>
+            </div>
+        </div>
+
+        <div id="family">
+            <h2>Family corner</h2>
+
+            <div class="card">
+                <div class="family-link">
+                    Family Calendar
+                    <small>Coming soon</small>
+                </div>
+
+                <div class="family-link">
+                    Our Memories
+                    <small>Coming soon</small>
+                </div>
+
+                <div class="family-link">
+                    Family Recipes
+                    <small>Coming soon</small>
+                </div>
+
+                <div class="family-link">
+                    Wishlists
+                    <small>Coming soon</small>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    House of ASE &middot; Est. 2021
+    <div>Made with love by Adhul, Sharu &amp; Ephi.</div>
+</footer>
+
+</body>
+</html>
